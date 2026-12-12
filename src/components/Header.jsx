@@ -26,18 +26,26 @@ export default function Header() {
     setMegaOpen(false);
   }, [location.pathname]);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileOpen]);
+
   const isTransparent = isHome && !scrolled && !megaOpen;
 
   const mainLinks = [
     { label: 'Home', to: '/' },
     { label: 'About Us', to: '/about' },
     { label: 'Staffing Solutions', to: '/solutions', hasMega: true },
-    { label: 'Industries', to: '/#industries' },
+    { label: 'Industries', to: '/industries' },
     { label: 'Careers', to: '/jobs' },
     { label: 'Contact Us', to: '/contact' },
   ];
 
   return (
+    <>
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isTransparent
@@ -239,7 +247,8 @@ export default function Header() {
         )}
       </AnimatePresence>
 
-      {/* Full-Screen Animated Mobile Menu */}
+      {/* Full-Screen Animated Mobile Menu (outside header so backdrop-blur doesn't trap fixed positioning) */}
+    </header>
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -247,7 +256,7 @@ export default function Header() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-0 top-[68px] z-40 flex flex-col justify-between overflow-y-auto bg-[#071421] px-6 py-8 text-white lg:hidden"
+            className="fixed inset-0 top-[68px] z-50 flex flex-col justify-between overflow-y-auto bg-[#071421] px-6 py-8 text-white lg:hidden"
           >
             <div className="space-y-6">
               <div className="flex items-center gap-2 text-xs font-medium tracking-wider text-[#00B8A9] uppercase">
@@ -296,6 +305,6 @@ export default function Header() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }

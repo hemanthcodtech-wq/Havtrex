@@ -23,6 +23,7 @@ import {
 import heroHome from '../assets/hero-home.jpg';
 import brandStatementImg from '../assets/brand-statement.jpg';
 import SEO from '../components/SEO';
+import MagneticButton from '../components/MagneticButton';
 import EmployerEnquiryForm from '../components/EmployerEnquiryForm';
 import ResumeSubmissionForm from '../components/ResumeSubmissionForm';
 import {
@@ -79,6 +80,20 @@ export default function HomePage() {
           start: 'top 78%',
         },
       });
+
+      gsap.utils.toArray('.reveal-section').forEach((el) => {
+        gsap.from(el, {
+          y: 32,
+          opacity: 0,
+          duration: 0.75,
+          ease: 'power2.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 82%',
+            once: true,
+          },
+        });
+      });
     }, heroRef);
 
     return () => ctx.revert();
@@ -100,9 +115,9 @@ export default function HomePage() {
           <img
             src={heroHome}
             alt="Diverse professionals collaborating in a modern American office"
-            className="hero-image-zoom h-full w-full object-cover opacity-35"
+            className="hero-image-zoom h-full w-full object-cover opacity-55"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#071421] via-[#071421]/85 to-[#0B1F35]/60" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#071421]/90 via-[#071421]/65 to-[#0B1F35]/35" />
         </div>
 
         {/* Subtle Animated Geometric Brand Elements */}
@@ -134,13 +149,15 @@ export default function HomePage() {
             </p>
 
             <div className="hero-stagger mt-10 flex flex-wrap items-center gap-4 font-nav">
-              <Link
-                to="/employers#request-talent"
-                className="inline-flex items-center gap-2.5 rounded-md bg-[#175CD3] px-7 py-4 text-sm font-semibold text-white shadow-lg transition-all hover:bg-[#00B8A9]"
-              >
-                Find the Right Talent
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+              <MagneticButton>
+                <Link
+                  to="/employers#request-talent"
+                  className="inline-flex items-center gap-2.5 rounded-md bg-[#175CD3] px-7 py-4 text-sm font-semibold text-white shadow-lg transition-all hover:bg-[#00B8A9]"
+                >
+                  Find the Right Talent
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </MagneticButton>
               <Link
                 to="/jobs"
                 className="inline-flex items-center gap-2.5 rounded-md border border-white/30 bg-white/5 px-7 py-4 text-sm font-semibold text-white backdrop-blur-xs transition-all hover:border-white hover:bg-white hover:text-[#0B1F35]"
@@ -209,7 +226,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. COMPANY INTRODUCTION */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="reveal-section bg-white py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
@@ -265,7 +282,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. STAFFING SOLUTIONS SECTION */}
-      <section className="bg-[#F2F6FA] py-20 lg:py-28">
+      <section className="reveal-section bg-[#F2F6FA] py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <span className="text-xs font-bold tracking-[0.2em] text-[#00B8A9] uppercase">
@@ -490,7 +507,7 @@ export default function HomePage() {
         <img
           src={brandStatementImg}
           alt="Professionals in a contemporary office environment"
-          className="absolute inset-0 h-full w-full object-cover opacity-25"
+          className="absolute inset-0 h-full w-full object-cover opacity-45"
           loading="lazy"
         />
         <div className="relative z-10 mx-auto max-w-4xl px-6">

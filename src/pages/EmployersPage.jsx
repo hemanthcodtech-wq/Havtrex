@@ -19,7 +19,7 @@ export default function EmployersPage() {
         <img
           src={heroEmployers}
           alt="Leadership team reviewing workforce strategy"
-          className="absolute inset-0 h-full w-full object-cover opacity-25"
+          className="absolute inset-0 h-full w-full object-cover opacity-45"
         />
         <div className="relative z-10 mx-auto max-w-7xl px-6">
           <span className="text-xs font-bold tracking-[0.2em] text-[#00B8A9] uppercase">

@@ -6,7 +6,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden bg-[#071421] text-white">
+    <footer className="relative overflow-hidden bg-[#071421] pb-16 text-white lg:pb-0">
       <div className="relative z-10 mx-auto max-w-7xl px-6 pt-16 pb-12">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Brand Column */}
