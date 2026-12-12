@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-navy: #0B1F35;
+  --color-corporate-blue: #175CD3;
+  --color-electric-teal: #00B8A9;
+  --color-arctic-white: #FFFFFF;
+  --color-ice-grey: #F2F6FA;
+  --color-midnight-navy: #071421;
+  --color-slate-text: #475569;
+  --color-soft-teal: #E4F7F5;
+  --color-border-grey: #DCE4ED;
+
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-nav: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-primary-navy);
+    background-color: var(--color-arctic-white);
+    scroll-behavior: auto;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+.hero-display {
+  font-size: clamp(2.5rem, 5.5vw + 1rem, 6.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.section-display {
+  font-size: clamp(2rem, 3.6vw + 0.75rem, 3.75rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.editorial-serif {
+  font-family: var(--font-serif);
+}
+
+.font-nav {
+  font-family: var(--font-nav);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2F6FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00B8A9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
