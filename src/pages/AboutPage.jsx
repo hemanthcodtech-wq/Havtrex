@@ -18,7 +18,7 @@ export default function AboutPage() {
     <div className="pt-24">
       <SEO
         title="About Us"
-        description="Learn about HAVTREX LLC, a New Jersey-based staffing and recruitment startup focused on meaningful connections between businesses and talented professionals."
+        description="Learn about HAVTREX LLC, a New Jersey-based workforce solutions and recruitment company focused on meaningful connections between businesses and talented professionals."
         canonicalPath="/about"
       />
 

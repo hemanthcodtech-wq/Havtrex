@@ -102,8 +102,8 @@ export default function HomePage() {
   return (
     <div ref={heroRef}>
       <SEO
-        title="Premium American Staffing & Workforce Solutions"
-        description="HAVTREX LLC is a New Jersey-based staffing and recruitment company connecting ambitious professionals with forward-thinking businesses through Contract Staffing, Full-Time Recruitment, and 1099 Engagements."
+        title="Workforce Solutions"
+        description="HAVTREX LLC is a workforce solutions and recruitment company based in New Jersey connecting ambitious professionals with forward-thinking businesses through Contract Staffing, Full-Time Recruitment, and 1099 Engagements."
         keywords="Staffing company in New Jersey, Contract staffing New Jersey, Full-time recruitment services, Workforce solutions New Jersey, Talent acquisition services, Independent contractor opportunities"
         canonicalPath="/"
       />
@@ -138,9 +138,8 @@ export default function HomePage() {
             </div>
 
             <h1 className="hero-stagger hero-display mt-6 font-heading font-extrabold text-white">
-              Great Talent.
-              <br />
-              <span className="text-[#00B8A9]">Greater Possibilities.</span>
+              Connecting Businesses with the{' '}
+              <span className="text-[#00B8A9]">Technology Talent</span> That Moves Them Forward.
             </h1>
 
             <p className="hero-stagger mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -241,7 +240,7 @@ export default function HomePage() {
                 </span>
               </h2>
               <p className="mt-6 text-base leading-relaxed text-[#475569]">
-                HAVTREX LLC is an emerging staffing and recruitment company based in New Jersey,
+                HAVTREX LLC is a workforce solutions and recruitment company based in New Jersey,
                 focused on connecting businesses with qualified professionals and helping individuals
                 discover meaningful career opportunities.
               </p>
@@ -253,7 +252,7 @@ export default function HomePage() {
               </p>
 
               <div className="mt-8 grid grid-cols-2 gap-4 border-t border-[#DCE4ED] pt-6 text-sm font-semibold text-[#0B1F35]">
-                <div>New Jersey-based startup</div>
+                <div>Technology &amp; workforce focus</div>
                 <div>Flexible engagement models</div>
                 <div>Employer-focused solutions</div>
                 <div>Candidate-centered approach</div>

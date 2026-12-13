@@ -9,7 +9,7 @@ export default function SEO({
   useEffect(() => {
     const fullTitle = title
       ? `${title} | HAVTREX LLC`
-      : 'HAVTREX LLC | Premium American Staffing & Workforce Solutions';
+      : 'HAVTREX LLC | Workforce Solutions';
     document.title = fullTitle;
 
     const setMeta = (name, content, isProperty = false) => {

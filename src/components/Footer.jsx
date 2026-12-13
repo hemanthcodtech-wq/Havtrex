@@ -113,7 +113,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-white/60 sm:flex-row sm:items-center">
-          <p>&copy; {currentYear} HAVTREX LLC. All rights reserved.</p>
+          <p>&copy; HAVTREX LLC. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-6">
             <Link to="/privacy-policy" className="hover:text-white transition-colors">
               Privacy Policy
